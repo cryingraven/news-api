@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="bbfa2f58-f3d9-490f-8166-f7cce739ec65" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CodeStyleSettingsInfer">
+    <option name="done" value="true" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <executable />
+    </execution>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectId" id="1dvF3eyf0HMW3JIwaWqzb0D3WDx" />
+  <component name="ProjectViewState">
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="true" />
+    <property name="WebServerToolWindowPanel.toolwindow.highlight.mappings" value="true" />
+    <property name="WebServerToolWindowPanel.toolwindow.highlight.symlinks" value="true" />
+    <property name="WebServerToolWindowPanel.toolwindow.show.date" value="false" />
+    <property name="WebServerToolWindowPanel.toolwindow.show.permissions" value="false" />
+    <property name="WebServerToolWindowPanel.toolwindow.show.size" value="false" />
+    <property name="android.sdk.path" value="$USER_HOME$/Library/Android/sdk" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="project.structure.last.edited" value="Project" />
+    <property name="project.structure.proportion" value="0.0" />
+    <property name="project.structure.side.proportion" value="0.0" />
+    <property name="settings.editor.selected.configurable" value="AndroidSdkUpdater" />
+    <property name="show.migrate.to.gradle.popup" value="false" />
+  </component>
+  <component name="RunManager">
+    <configuration name="Run" type="PythonConfigurationType" factoryName="Python">
+      <module name="TadikoApi" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="$PROJECT_DIR$/env/bin/python" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/run.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="ServiceViewManager">
+    <option name="viewStates">
+      <list>
+        <serviceView>
+          <treeState>
+            <expand />
+            <select />
+          </treeState>
+        </serviceView>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bbfa2f58-f3d9-490f-8166-f7cce739ec65" name="Default Changelist" comment="" />
+      <created>1593297461211</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1593297461211</updated>
+      <workItem from="1593297463403" duration="6922000" />
+      <workItem from="1593310964808" duration="47000" />
+      <workItem from="1593315252324" duration="1474000" />
+      <workItem from="1593402401004" duration="522000" />
+      <workItem from="1593424099879" duration="160000" />
+      <workItem from="1593854021767" duration="131000" />
+      <workItem from="1593860460570" duration="13000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="440" y="177" key="#Deployment" timestamp="1593308911544">
+      <screen x="0" y="23" width="1680" height="978" />
+    </state>
+    <state x="440" y="177" key="#Deployment/0.23.1680.978@0.23.1680.978" timestamp="1593308911544" />
+    <state x="304" y="174" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1593300453896">
+      <screen x="0" y="23" width="1680" height="978" />
+    </state>
+    <state x="304" y="174" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.23.1680.978@0.23.1680.978" timestamp="1593300453896" />
+    <state width="1638" height="264" key="GridCell.Tab.0.bottom" timestamp="1593316770287">
+      <screen x="0" y="23" width="1680" height="978" />
+    </state>
+    <state width="1638" height="264" key="GridCell.Tab.0.bottom/0.23.1680.978@0.23.1680.978" timestamp="1593316770287" />
+    <state width="1638" height="264" key="GridCell.Tab.0.center" timestamp="1593316770286">
+      <screen x="0" y="23" width="1680" height="978" />
+    </state>
+    <state width="1638" height="264" key="GridCell.Tab.0.center/0.23.1680.978@0.23.1680.978" timestamp="1593316770286" />
+    <state width="1638" height="264" key="GridCell.Tab.0.left" timestamp="1593316770285">
+      <screen x="0" y="23" width="1680" height="978" />
+    </state>
+    <state width="1638" height="264" key="GridCell.Tab.0.left/0.23.1680.978@0.23.1680.978" timestamp="1593316770285" />
+    <state width="1638" height="264" key="GridCell.Tab.0.right" timestamp="1593316770287">
+      <screen x="0" y="23" width="1680" height="978" />
+    </state>
+    <state width="1638" height="264" key="GridCell.Tab.0.right/0.23.1680.978@0.23.1680.978" timestamp="1593316770287" />
+    <state x="328" y="93" key="SettingsEditor" timestamp="1593297618891">
+      <screen x="0" y="23" width="1680" height="978" />
+    </state>
+    <state x="328" y="93" key="SettingsEditor/0.23.1680.978@0.23.1680.978" timestamp="1593297618891" />
+    <state x="680" y="418" key="WebDeployment.AddServerDialog.v.1" timestamp="1593308556403">
+      <screen x="0" y="23" width="1680" height="978" />
+    </state>
+    <state x="680" y="418" key="WebDeployment.AddServerDialog.v.1/0.23.1680.978@0.23.1680.978" timestamp="1593308556403" />
+    <state x="517" y="344" key="com.intellij.ide.util.TipDialog" timestamp="1593860459864">
+      <screen x="0" y="23" width="1680" height="977" />
+    </state>
+    <state x="517" y="344" key="com.intellij.ide.util.TipDialog/0.23.1680.977@0.23.1680.977" timestamp="1593860459864" />
+    <state x="517" y="344" key="com.intellij.ide.util.TipDialog/0.23.1680.978@0.23.1680.978" timestamp="1593402724384" />
+    <state x="421" y="237" width="837" height="550" key="find.popup" timestamp="1593316754234">
+      <screen x="0" y="23" width="1680" height="978" />
+    </state>
+    <state x="421" y="237" width="837" height="550" key="find.popup/0.23.1680.978@0.23.1680.978" timestamp="1593316754234" />
+    <state x="746" y="249" key="ftp.server.browser" timestamp="1593308907758">
+      <screen x="0" y="23" width="1680" height="978" />
+    </state>
+    <state x="746" y="249" key="ftp.server.browser/0.23.1680.978@0.23.1680.978" timestamp="1593308907758" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/TadikoApi$Run.coverage" NAME="Run Coverage Results" MODIFIED="1593316580017" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
